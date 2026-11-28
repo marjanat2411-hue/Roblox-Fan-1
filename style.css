@@ -45,6 +45,7 @@ main {
     background-color: white;
     max-width: 1000px;
     margin: 0 auto;
+  
     padding: 20px;
     border-radius: 10px;
 }
@@ -59,6 +60,7 @@ main {
 .section {
     margin: 30px 0;
     padding: 20px;
+    text-align: center;
     border: 2px solid #ccc;
     border-radius: 10px;
 }
