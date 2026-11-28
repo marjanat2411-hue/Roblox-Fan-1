@@ -13,8 +13,8 @@ body{
 }
 
 header {
-    background-color: ;
-    color: ;
+    background-color:#0d95b8 ;
+    color: #0e30ab;
     padding: 20px;
     text-align: center;
 }
@@ -31,7 +31,7 @@ h1 {
 }
 
 .nav-button {
-    background-color: ;
+    background-color: #ff0000;
     color: white;
     padding: 10px 15px;
     margin: 5px;
@@ -52,7 +52,7 @@ main {
 .fk {
     margin: 30px 0;
     padding: 20px;
-    border: 2px solid #;
+    border: 2px solid #ff0000;
     border-radius: 10px;
 }
 
@@ -65,7 +65,7 @@ main {
 
 h2 {
     font-size: 24px;
-    color: ;
+    color: #057d39;
     text-align: center;
 }
 
@@ -89,7 +89,7 @@ h3{
     text-align: center;
 }
 footer {
-    background-color: ;
+    background-color: #057d39;
     color: white;
     text-align: center;
     padding: 15px;
